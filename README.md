@@ -1,3 +1,5 @@
+
+
 # 介绍
 `NginxGUI` 是基于 `electron` + `nuomi` + `antd` 开发的 `nginx` 图形化工具，以可视化方式操作和管理 `nginx`
 ，比如可以实时查看日志，监听配置文件自动重启等，主要面向前后端web开发人员，可以有效降低对 `nginx` 的使用成本，提升生产效率。
@@ -12,7 +14,7 @@
 ```sh
 yarn install   # 安装依赖包
 yarn start     # 启动页面
-yarn dev       # 启动客户端
+yarn dev       # 启动客户端（需先执行 yarn start）
 ```
 
 ## 构建
